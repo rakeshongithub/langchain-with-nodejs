@@ -1,0 +1,24 @@
+{
+  "name": "langchain-with-nodejs",
+  "version": "1.0.0",
+  "description": "Node.js project with LangChain dependencies",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "type": "module",
+  "keywords": [
+    "langchain",
+    "nodejs"
+  ],
+  "author": "Rakesh Kumar",
+  "license": "MIT",
+  "dependencies": {
+    "@langchain/anthropic": "^0.3.26",
+    "@langchain/google-genai": "^0.2.16",
+    "@langchain/groq": "^0.2.3",
+    "@langchain/openai": "^0.6.9",
+    "dotenv": "^17.2.1",
+    "langchain": "^0.3.31"
+  }
+}
